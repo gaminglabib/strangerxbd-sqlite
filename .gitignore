@@ -1,0 +1,8 @@
+.env
+node_modules/
+*.bak
+*.backup
+*.cover-backup
+*.sqlite-wal
+*.sqlite-shm
+*.log
